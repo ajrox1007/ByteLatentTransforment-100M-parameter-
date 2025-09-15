@@ -87,3 +87,6 @@ A robust PyTorch training and evaluation regime,
 And clear, interpretable performance metrics on open text data.
 
 The model achieves 1.1360 validation loss, 1.6389 bits per byte, and a perplexity of 3.11 after 5 epochs. The codebase is engineered for flexible experimentation and extensibility at the byte-sequence modeling frontier.
+
+Access Notebook here: https://colab.research.google.com/drive/1NslEX6VCXcK0ew1CJc3ausfx-rx2yZf1?usp=sharing
+
