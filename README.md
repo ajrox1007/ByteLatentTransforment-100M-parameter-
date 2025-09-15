@@ -43,6 +43,10 @@ Average Patch Size	2.00
 Compression Ratio	2.00x
 Total Patches (val set)	48,640
 Total Bytes (val set)	97,280
+
+<img width="1088" height="601" alt="Screenshot 2025-09-15 at 3 50 17 PM" src="https://github.com/user-attachments/assets/eafeb5b7-4582-40c9-9edc-0d04ea465a6f" />
+
+
 Details:
 
 Average bits per byte (BPB) is the most direct measure of efficiency for byte-level models: lower is better, with 1.6389 considered competitive for moderate-scale byte LMs on English text.
